@@ -1,3 +1,5 @@
+#This code will eventually be merged into our final mission 2 code - Yuze Liu
+
 from pybricks.hubs import PrimeHub
 from pybricks.pupdevices import Motor, ColorSensor, UltrasonicSensor, ForceSensor
 from pybricks.parameters import Button, Color, Direction, Port, Side, Stop
